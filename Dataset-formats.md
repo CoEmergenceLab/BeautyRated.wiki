@@ -15,6 +15,4 @@ The format for the the Beauty aesthetic evaluation model is listed below, with a
 | 9  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3468.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3468.JPG" alt="drawing" width="60" height="40" alt="DSC_3468.JPG" title="DSC_3468.JPG" /></a> | 62 |
 | 10  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3469.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3469.JPG" alt="drawing" width="60" height="40" alt="DSC_3469.JPG" title="DSC_3469.JPG" /></a> | 73 |
 
-## Variational Autoencoder (VAE) / Recurrent Neural Network (RNN) / Controller
-The dataset used by the VAE is simply the time-lapse images, while the controller model also includes actions: the attract/repellent used, it's amount, concentration and location on the plate where it was dropped. As shown below, each action has its own id, which corresponds to a particular combination of these elements.
 
