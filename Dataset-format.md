@@ -1,8 +1,8 @@
-The formate for the the Beauty aesthetic evaluation model is listed below, with a few examples from the actual dataset
+The format for the the Beauty aesthetic evaluation model is listed below, with a few examples from the actual dataset
 
 |  ID |  IMAGE |  RATING (0-100) |
 |---|:---:|---:|
-| 1 | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" alt="drawing" width="60" height="40" alt="DSC_3455.JPG" /></a>  | 41  |
+| 1 | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" alt="drawing" width="60" height="40" alt="DSC_3455.JPG" title="DSC_3455.JPG" /></a>  | 41  |
 |   |   |   |
 |   |   |   |
 |   |   |   |
