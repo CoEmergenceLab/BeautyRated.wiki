@@ -4,7 +4,7 @@ The format for the the Beauty aesthetic evaluation model is listed below, with a
 |---|:---:|---:|
 | 1 | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3455.JPG" alt="drawing" width="60" height="40" alt="DSC_3455.JPG" title="DSC_3455.JPG" /></a> | 41 |
 | 2  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3457.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3457.JPG" alt="drawing" width="60" height="40" alt="DSC_3457.JPG" title="DSC_3457.JPG" /></a> | 46 |
-|   |   |   |
+| 3  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3459.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3459.JPG" alt="drawing" width="60" height="40" alt="DSC_3459.JPG" title="DSC_3459.JPG" /></a> | 43 |
 |   |   |   |
 |   |   |   |
 |   |   |   |
