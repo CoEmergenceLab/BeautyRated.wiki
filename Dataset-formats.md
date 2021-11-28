@@ -1,3 +1,5 @@
+## Aesthetic Evaluation
+
 The format for the the Beauty aesthetic evaluation model is listed below, with a few examples from the actual dataset
 
 |  ID |  IMAGE |  RATING (0-100) |
@@ -12,3 +14,5 @@ The format for the the Beauty aesthetic evaluation model is listed below, with a
 | 8  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3466.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3466.JPG" alt="drawing" width="60" height="40" alt="DSC_3466.JPG" title="DSC_3466.JPG" /></a> | 94 |
 | 9  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3468.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3468.JPG" alt="drawing" width="60" height="40" alt="DSC_3468.JPG" title="DSC_3468.JPG" /></a> | 62 |
 | 10  | <a href="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3469.JPG" target="_blank"><img src="https://ccastellanos.com/wp-content/gallery/beauty/DSC_3469.JPG" alt="drawing" width="60" height="40" alt="DSC_3469.JPG" title="DSC_3469.JPG" /></a> | 73 |
+
+## Variational Autoencoder (VAE) / Recurrent Neural Network (RNN)
